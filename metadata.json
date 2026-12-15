@@ -1,0 +1,6 @@
+{
+  "name": "LASTNUMBER TATTOO STUDIO",
+  "description": "Luxury custom tattoo artistry in Vosloorus/Thokoza and Mbombela. Black and grey realism, fine-detail tattoos, portraits, half sleeves from R600, and full back pieces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
